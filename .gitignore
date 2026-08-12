@@ -1,0 +1,33 @@
+# Các file được tạo tự động
+.gradle/
+.idea/
+*.iml
+local.properties
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# API Keys (KHÔNG commit file này)
+local.properties
+
+# DataStore
+files/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IntelliJ/Android Studio
+*.class
+*.log
+out/
+gen/

@@ -1,0 +1,8 @@
+<resources>
+    <!--
+        XML theme cho MainActivity. App dùng Jetpack Compose thuần nên không cần
+        Material3 XML components — AppCompat.DayNight.NoActionBar là đủ.
+        Toàn bộ theming (màu sắc, typography) được xử lý bởi JazTheme() trong Compose.
+    -->
+    <style name="Theme.JAZ" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>

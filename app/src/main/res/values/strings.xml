@@ -1,0 +1,278 @@
+﻿<resources>
+    <string name="app_name">JAZ</string>
+    <string name="app_description">Trợ lý học tập thông minh</string>
+
+    <!-- Auth -->
+    <string name="label_email">Email</string>
+    <string name="label_password">Mật khẩu</string>
+    <string name="label_confirm_password">Xác nhận mật khẩu</string>
+    <string name="label_display_name">Tên hiển thị</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="btn_register">Đăng ký</string>
+    <string name="btn_sign_out">Đăng xuất</string>
+    <string name="link_go_to_register">Chưa có tài khoản? Đăng ký ngay</string>
+    <string name="link_go_to_login">Đã có tài khoản? Đăng nhập</string>
+    <string name="login_title">Đăng nhập vào JAZ</string>
+    <string name="register_title">Đăng ký tài khoản JAZ</string>
+    <string name="password_strength_label">Độ mạnh mật khẩu: %s</string>
+    <string name="password_strength_weak">Yếu</string>
+    <string name="password_strength_medium">Trung bình</string>
+    <string name="password_strength_strong">Mạnh</string>
+    <string name="mfa_dialog_title">Xác thực 2 yếu tố</string>
+    <string name="mfa_dialog_body">Nhập mã 6 số từ app xác thực của bạn.</string>
+    <string name="mfa_code_label">Mã xác thực</string>
+    <string name="btn_confirm">Xác nhận</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Chào buổi sáng!</string>
+    <string name="home_greeting_afternoon">Chào buổi chiều!</string>
+    <string name="home_greeting_evening">Chào buổi tối!</string>
+    <string name="home_subtitle">Hôm nay bạn muốn học gì?</string>
+    <string name="home_quick_chat">Chat với AI</string>
+    <string name="home_quick_lessons">Bài học</string>
+    <string name="home_banner_title">Trợ lý học tập thông minh</string>
+    <string name="home_banner_body">Đặt câu hỏi về bất kỳ môn học nào và nhận giải thích chi tiết từ AI.</string>
+    <string name="home_banner_cta">Bắt đầu chat</string>
+    <string name="home_dashboard_title">Bảng điều khiển học tập</string>
+    <string name="home_stat_questions">Câu hỏi đã đặt</string>
+    <string name="home_stat_quiz_accuracy">Tỷ lệ đúng quiz</string>
+    <string name="home_top_subjects">Môn học được hỏi nhiều nhất</string>
+    <string name="home_ai_insights">Nhận xét từ AI</string>
+    <string name="home_insights_loading">Đang phân tích...</string>
+    <string name="home_subject_count">%1$s · %2$d câu</string>
+
+    <!-- Chat -->
+    <string name="chat_title">JAZ AI</string>
+    <string name="chat_typing">Đang soạn…</string>
+    <string name="chat_placeholder">Nhắn tin với JAZ AI…</string>
+    <string name="chat_welcome">Xin chào! Tôi là JAZ AI 👋</string>
+    <string name="chat_welcome_sub">Hãy đặt câu hỏi về bài học hoặc chủ đề bạn muốn tìm hiểu.</string>
+    <string name="btn_send">Gửi</string>
+    <string name="btn_ask_ai">Hỏi AI về bài này</string>
+
+    <!-- Ask AI -->
+    <string name="ask_ai_title">Hỏi AI</string>
+    <string name="ask_ai_question_label">Câu hỏi của bạn</string>
+    <string name="ask_ai_question_placeholder">Nhập câu hỏi của bạn...</string>
+    <string name="ask_ai_subject_label">Môn học</string>
+    <string name="ask_ai_level_label">Trình độ học vấn</string>
+    <string name="ask_ai_style_label">Phong cách giải thích</string>
+    <string name="ask_ai_style_short_desc">Giải thích ngắn gọn, súc tích</string>
+    <string name="ask_ai_style_detailed_desc">Giải thích chi tiết theo trình độ học vấn</string>
+    <string name="ask_ai_style_step_desc">Hướng dẫn từng bước từ đầu đến cuối</string>
+    <string name="ask_ai_btn_submitting">Đang xử lý...</string>
+    <string name="ask_ai_btn_submit">Hỏi AI</string>
+    <string name="ask_ai_upload_image">Tải ảnh lên</string>
+
+    <!-- AI Answer -->
+    <string name="ai_answer_title">AI Answer</string>
+    <string name="ai_loading_default">AI đang trả lời...</string>
+    <string name="ai_follow_up_placeholder">Hỏi tiếp theo...</string>
+    <string name="ai_follow_up_section">Câu hỏi tiếp theo</string>
+    <string name="ai_quiz_ready_title">Quiz thực hành đã sẵn sàng!</string>
+    <string name="ai_quiz_ready_body">Kiểm tra hiểu bài với 1 quiz thực hành nhanh dựa trên câu hỏi này.</string>
+    <string name="btn_start_quiz">Bắt đầu Quiz</string>
+    <string name="ai_loading_follow_up">Đang trả lời...</string>
+
+    <!-- Learning -->
+    <string name="learning_title">Học tập Toán</string>
+    <string name="learning_filter_all">Tất cả</string>
+    <string name="learning_empty">Chưa có nội dung học tập</string>
+
+    <!-- Library -->
+    <string name="library_title">Thư viện cá nhân</string>
+    <string name="library_search_placeholder">Tìm kiếm câu hỏi cũ...</string>
+    <string name="library_filter_all">Tất cả</string>
+    <string name="library_tab_questions">Câu hỏi</string>
+    <string name="library_tab_quizzes">Lịch sử quiz</string>
+    <string name="library_empty_questions">Chưa có lịch sử câu hỏi nào.</string>
+    <string name="library_empty_quizzes">Chưa có lịch sử làm quiz nào.</string>
+    <string name="library_offline_banner">Không có mạng — hiển thị dữ liệu đã lưu. Câu hỏi mới sẽ tự đồng bộ khi có internet.</string>
+    <string name="library_suggest_topic">Bạn hỏi nhiều về \"%s\", nên ôn tập lại chủ đề này!</string>
+    <string name="library_btn_create_quiz">Tạo quiz ôn tập</string>
+    <string name="library_quiz_default_topic">Quiz ôn tập</string>
+    <string name="library_quiz_no_detail">Không có chi tiết câu hỏi cho lượt làm quiz này.</string>
+    <string name="quiz_user_answer_label">Câu trả lời của bạn: </string>
+    <string name="quiz_correct_answer_label">Đáp án đúng: </string>
+    <string name="quiz_no_answer">(không trả lời)</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Tài khoản</string>
+    <string name="profile_sign_out_confirm">Bạn có chắc muốn đăng xuất không?</string>
+    <string name="profile_btn_security">Bảo mật &amp; An toàn</string>
+    <string name="profile_gamification_error">Không tải được dữ liệu trò chơi hóa: %s</string>
+    <string name="profile_level">Cấp %d</string>
+    <string name="profile_xp_progress">%1$d/%2$d XP tới cấp %3$d</string>
+    <string name="profile_stat_questions">Câu hỏi đã hỏi</string>
+    <string name="profile_stat_quizzes">Quiz đã làm</string>
+    <string name="profile_stat_perfect">Điểm tuyệt đối</string>
+    <string name="profile_badges_title">Huy hiệu thành tích</string>
+    <string name="profile_leaderboard_title">Bảng xếp hạng</string>
+    <string name="profile_leaderboard_empty">Chưa có dữ liệu xếp hạng.</string>
+    <string name="profile_leaderboard_your_rank">Hạng của bạn</string>
+    <string name="profile_language_label">Ngôn ngữ</string>
+    <string name="profile_language_vi">Tiếng Việt</string>
+    <string name="profile_language_en">Tiếng Anh</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Thông báo</string>
+    <string name="notifications_empty">Chưa có thông báo nào.</string>
+    <string name="notifications_section_mistakes">Cảnh báo lỗi lặp lại</string>
+    <string name="notifications_section_bookmarks">Nhắc xem lại câu đã đánh dấu</string>
+    <string name="notifications_section_motivation">Động lực học tập</string>
+
+    <!-- Security -->
+    <string name="security_title">Bảo mật &amp; An toàn</string>
+    <string name="security_2fa_title">Xác thực hai yếu tố (2FA)</string>
+    <string name="security_2fa_none_desc">Chưa bật. Bật 2FA để bảo vệ tài khoản bằng app xác thực (Google Authenticator, Authy...).</string>
+    <string name="security_2fa_btn_enable">Bật xác thực 2 yếu tố</string>
+    <string name="security_2fa_step1">1. Quét mã QR bằng app xác thực:</string>
+    <string name="security_2fa_manual_secret">Hoặc nhập thủ công secret:</string>
+    <string name="security_2fa_step2">2. Nhập mã 6 số từ app để xác nhận:</string>
+    <string name="security_2fa_active_status">Đang bật</string>
+    <string name="security_2fa_active_desc">Tài khoản được bảo vệ bằng app xác thực. Mỗi lần đăng nhập sẽ yêu cầu mã 6 số.</string>
+    <string name="security_2fa_btn_disable">Tắt 2FA</string>
+    <string name="security_2fa_disable_title">Tắt xác thực 2 yếu tố</string>
+    <string name="security_2fa_disable_body">Bạn có chắc muốn tắt bảo vệ 2FA? Tài khoản sẽ ít an toàn hơn.</string>
+    <string name="security_encryption_title">Mã hóa dữ liệu</string>
+    <string name="security_encryption_desc">Câu hỏi, câu trả lời và ảnh đính kèm được mã hóa AES-256 trước khi lưu lên máy chủ. Khóa mã hóa được dẫn xuất từ mật khẩu của bạn và không bao giờ rời khỏi thiết bị.</string>
+    <string name="security_encryption_active">Đang hoạt động</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome">Chào mừng đến với JAZ! 👋</string>
+    <string name="onboarding_subtitle">Trợ lý học Toán thông minh</string>
+    <string name="onboarding_pick_level">Bạn đang học ở cấp nào?</string>
+    <string name="btn_continue">Tiếp tục</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title_default">Quiz ôn tập</string>
+    <string name="quiz_no_quiz">Không có bài quiz nào. Hãy tạo quiz từ Thư viện cá nhân.</string>
+    <string name="quiz_progress">Câu %1$d/%2$d</string>
+    <string name="quiz_fill_placeholder">Điền vào chỗ trống...</string>
+    <string name="quiz_answer_placeholder">Nhập câu trả lời...</string>
+    <string name="quiz_correct">Chính xác!</string>
+    <string name="quiz_wrong_prefix">Chưa đúng. Đáp án:</string>
+    <string name="quiz_btn_check">Kiểm tra</string>
+    <string name="quiz_btn_next">Câu tiếp theo</string>
+    <string name="quiz_btn_result">Xem kết quả</string>
+    <string name="quiz_btn_done">Xong</string>
+    <string name="quiz_correct_answers">Câu trả lời đúng</string>
+    <string name="quiz_answer_correct_label">Đáp án đúng: </string>
+    <string name="quiz_setup_title">Tạo quiz ôn tập</string>
+    <string name="quiz_setup_select_types">Chọn loại câu hỏi bạn muốn ôn tập:</string>
+    <string name="btn_cancel">Huỷ</string>
+    <string name="btn_create_quiz">Tạo quiz</string>
+
+    <!-- Image Picker -->
+    <string name="image_picker_title">Tải ảnh lên</string>
+    <string name="image_picker_gallery_title">Tải lên từ thư viện</string>
+    <string name="image_picker_gallery_subtitle">Chọn ảnh có sẵn trên thiết bị</string>
+    <string name="image_picker_camera_title">Chụp ảnh mới</string>
+    <string name="image_picker_camera_subtitle">Mở camera để chụp ảnh</string>
+
+    <!-- Errors -->
+    <string name="error_title">Đã có lỗi xảy ra</string>
+    <string name="error_dismiss">Đóng</string>
+    <string name="error_network">Không có kết nối mạng. Vui lòng thử lại.</string>
+
+    <!-- Navigation back -->
+    <string name="nav_back">Quay lại</string>
+
+    <!-- Enum: QuizQuestionType -->
+    <string name="quiz_type_multiple_choice">Trắc nghiệm</string>
+    <string name="quiz_type_short_answer">Trả lời ngắn</string>
+    <string name="quiz_type_fill_in_blank">Điền vào chỗ trống</string>
+
+    <!-- Enum: Subject -->
+    <string name="subject_mathematics">Toán</string>
+    <string name="subject_english">Anh</string>
+    <string name="subject_history">Sử</string>
+
+    <!-- Enum: ExplanationStyle -->
+    <string name="style_short">Short</string>
+    <string name="style_detailed">Detailed</string>
+    <string name="style_step_by_step">Step-by-step</string>
+
+    <!-- Enum: EducationLevel (chat) -->
+    <string name="edu_level_elementary">Tiểu học</string>
+    <string name="edu_level_middle_school">Trung học cơ sở</string>
+    <string name="edu_level_high_school">Trung học phổ thông</string>
+    <string name="edu_level_university">Đại học</string>
+
+    <!-- Enum: EducationLevel (onboarding) -->
+    <string name="edu_level_middle_school_desc">Lớp 6-9</string>
+    <string name="edu_level_high_school_desc">Lớp 10-12</string>
+    <string name="edu_level_university_desc">Sinh viên đại học</string>
+
+    <!-- Badge titles -->
+    <string name="badge_first_question_title">Câu hỏi đầu tiên</string>
+    <string name="badge_first_question_desc">Đặt câu hỏi đầu tiên cho AI</string>
+    <string name="badge_curious_learner_title">Ham học hỏi</string>
+    <string name="badge_curious_learner_desc">Đặt 50 câu hỏi cho AI</string>
+    <string name="badge_first_quiz_title">Quiz đầu tiên</string>
+    <string name="badge_first_quiz_desc">Hoàn thành 1 bài quiz ôn tập</string>
+    <string name="badge_quiz_expert_title">Chuyên gia luyện tập</string>
+    <string name="badge_quiz_expert_desc">Hoàn thành 20 bài quiz ôn tập</string>
+    <string name="badge_perfect_score_title">Điểm tuyệt đối</string>
+    <string name="badge_perfect_score_desc">Đạt 100% điểm trong 1 bài quiz</string>
+    <string name="badge_level5_title">Cấp 5</string>
+    <string name="badge_level5_desc">Đạt tới cấp độ 5</string>
+
+    <!-- Aliases / missing keys referenced by screen files -->
+    <string name="ai_answer_bookmark">Đánh dấu</string>
+    <string name="ai_answer_unbookmark">Bỏ đánh dấu</string>
+    <string name="ai_answer_follow_up_loading">Đang trả lời…</string>
+    <string name="ai_answer_follow_up_placeholder">Hỏi tiếp theo…</string>
+    <string name="ai_answer_follow_up_section">Câu hỏi tiếp theo</string>
+    <string name="ai_answer_loading">AI đang trả lời…</string>
+    <string name="ai_answer_quiz_ready_title">Quiz thực hành đã sẵn sàng!</string>
+    <string name="ai_answer_quiz_ready_body">Kiểm tra hiểu bài với 1 quiz thực hành nhanh dựa trên câu hỏi này.</string>
+    <string name="ai_answer_start_quiz">Bắt đầu Quiz</string>
+    <string name="ask_ai_edu_level_label">Trình độ học vấn</string>
+    <string name="ask_ai_processing">Đang xử lý…</string>
+    <string name="ask_ai_remove_image">Xóa ảnh</string>
+    <string name="ask_ai_submit">Hỏi AI</string>
+    <string name="badge_level_5_title">Cấp 5</string>
+    <string name="badge_level_5_desc">Đạt tới cấp độ 5</string>
+    <string name="cancel">Hủy</string>
+    <string name="chat_empty_greeting">Xin chào! Tôi là JAZ AI 👋</string>
+    <string name="chat_empty_hint">Hãy đặt câu hỏi về bài học hoặc chủ đề bạn muốn tìm hiểu.</string>
+    <string name="chat_input_placeholder">Nhắn tin với JAZ AI…</string>
+    <string name="chat_send">Gửi</string>
+    <string name="dialog_close">Đóng</string>
+    <string name="learning_ask_ai_btn">Hỏi AI về bài này</string>
+    <string name="library_create_quiz_btn">Tạo quiz ôn tập</string>
+    <string name="library_no_answer">(không trả lời)</string>
+    <string name="library_suggest_prefix">Bạn hỏi nhiều về &quot;%s&quot;, nên ôn tập lại chủ đề này!</string>
+    <string name="library_your_answer_label">Câu trả lời của bạn: </string>
+    <string name="profile_level_detail">Cấp %d</string>
+    <string name="profile_security_btn">Bảo mật &amp; An toàn</string>
+    <string name="profile_sign_out_btn">Đăng xuất</string>
+    <string name="profile_sign_out_dialog_title">Đăng xuất</string>
+    <string name="profile_sign_out_dialog_body">Bạn có chắc muốn đăng xuất không?</string>
+    <string name="profile_xp">%d XP</string>
+    <string name="quiz_check">Kiểm tra</string>
+    <string name="quiz_correct_label">Đáp án đúng: </string>
+    <string name="quiz_done">Xong</string>
+    <string name="quiz_incorrect">Chưa đúng. Đáp án:</string>
+    <string name="quiz_next_question">Câu tiếp theo</string>
+    <string name="quiz_question_counter">Câu %1$d/%2$d</string>
+    <string name="quiz_score_format">%1$d/%2$d câu đúng</string>
+    <string name="quiz_screen_title">Quiz: %s</string>
+    <string name="quiz_screen_title_default">Quiz ôn tập</string>
+    <string name="quiz_see_result">Xem kết quả</string>
+    <string name="quiz_setup_confirm">Tạo quiz</string>
+    <string name="quiz_setup_subtitle">Chọn loại câu hỏi bạn muốn ôn tập:</string>
+    <string name="quiz_short_answer_placeholder">Nhập câu trả lời…</string>
+    <string name="security_2fa_active">Đang bật</string>
+    <string name="security_2fa_code_label">Mã xác thực</string>
+    <string name="security_2fa_confirm_btn">Xác nhận</string>
+    <string name="security_2fa_disable_btn">Tắt 2FA</string>
+    <string name="security_2fa_enable_btn">Bật xác thực 2 yếu tố</string>
+    <string name="security_2fa_enroll_manual">Hoặc nhập thủ công secret:</string>
+    <string name="security_2fa_enroll_step1">1. Quét mã QR bằng app xác thực:</string>
+    <string name="security_2fa_enroll_step2">2. Nhập mã 6 số từ app để xác nhận:</string>
+    <string name="security_disable_2fa_title">Tắt xác thực 2 yếu tố</string>
+    <string name="security_disable_2fa_body">Bạn có chắc muốn tắt bảo vệ 2FA? Tài khoản sẽ ít an toàn hơn.</string>
+    <string name="security_disable_2fa_confirm">Xác nhận</string>
+</resources>

@@ -1,0 +1,278 @@
+﻿<resources>
+    <string name="app_name">JAZ</string>
+    <string name="app_description">Smart learning assistant</string>
+
+    <!-- Auth -->
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm password</string>
+    <string name="label_display_name">Display name</string>
+    <string name="btn_login">Sign in</string>
+    <string name="btn_register">Sign up</string>
+    <string name="btn_sign_out">Sign out</string>
+    <string name="link_go_to_register">Don\'t have an account? Sign up</string>
+    <string name="link_go_to_login">Already have an account? Sign in</string>
+    <string name="login_title">Sign in to JAZ</string>
+    <string name="register_title">Create your JAZ account</string>
+    <string name="password_strength_label">Password strength: %s</string>
+    <string name="password_strength_weak">Weak</string>
+    <string name="password_strength_medium">Medium</string>
+    <string name="password_strength_strong">Strong</string>
+    <string name="mfa_dialog_title">Two-factor authentication</string>
+    <string name="mfa_dialog_body">Enter the 6-digit code from your authenticator app.</string>
+    <string name="mfa_code_label">Authentication code</string>
+    <string name="btn_confirm">Confirm</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Good morning!</string>
+    <string name="home_greeting_afternoon">Good afternoon!</string>
+    <string name="home_greeting_evening">Good evening!</string>
+    <string name="home_subtitle">What do you want to learn today?</string>
+    <string name="home_quick_chat">Chat with AI</string>
+    <string name="home_quick_lessons">Lessons</string>
+    <string name="home_banner_title">Smart learning assistant</string>
+    <string name="home_banner_body">Ask questions about any subject and get detailed explanations from AI.</string>
+    <string name="home_banner_cta">Start chatting</string>
+    <string name="home_dashboard_title">Learning dashboard</string>
+    <string name="home_stat_questions">Questions asked</string>
+    <string name="home_stat_quiz_accuracy">Quiz accuracy</string>
+    <string name="home_top_subjects">Most asked subjects</string>
+    <string name="home_ai_insights">AI insights</string>
+    <string name="home_insights_loading">Analyzing...</string>
+    <string name="home_subject_count">%1$s · %2$d questions</string>
+
+    <!-- Chat -->
+    <string name="chat_title">JAZ AI</string>
+    <string name="chat_typing">Typing…</string>
+    <string name="chat_placeholder">Message JAZ AI…</string>
+    <string name="chat_welcome">Hello! I\'m JAZ AI 👋</string>
+    <string name="chat_welcome_sub">Ask me anything about your lessons or topics you want to explore.</string>
+    <string name="btn_send">Send</string>
+    <string name="btn_ask_ai">Ask AI about this</string>
+
+    <!-- Ask AI -->
+    <string name="ask_ai_title">Ask AI</string>
+    <string name="ask_ai_question_label">Your question</string>
+    <string name="ask_ai_question_placeholder">Enter your question...</string>
+    <string name="ask_ai_subject_label">Subject</string>
+    <string name="ask_ai_level_label">Education level</string>
+    <string name="ask_ai_style_label">Explanation style</string>
+    <string name="ask_ai_style_short_desc">Brief and concise explanation</string>
+    <string name="ask_ai_style_detailed_desc">Detailed explanation tailored to your level</string>
+    <string name="ask_ai_style_step_desc">Step-by-step guide from start to finish</string>
+    <string name="ask_ai_btn_submitting">Processing...</string>
+    <string name="ask_ai_btn_submit">Ask AI</string>
+    <string name="ask_ai_upload_image">Upload image</string>
+
+    <!-- AI Answer -->
+    <string name="ai_answer_title">AI Answer</string>
+    <string name="ai_loading_default">AI is answering...</string>
+    <string name="ai_follow_up_placeholder">Ask a follow-up...</string>
+    <string name="ai_follow_up_section">Follow-up questions</string>
+    <string name="ai_quiz_ready_title">Practice quiz ready!</string>
+    <string name="ai_quiz_ready_body">Test your understanding with a quick practice quiz based on this question.</string>
+    <string name="btn_start_quiz">Start Quiz</string>
+    <string name="ai_loading_follow_up">Answering...</string>
+
+    <!-- Learning -->
+    <string name="learning_title">Math Learning</string>
+    <string name="learning_filter_all">All</string>
+    <string name="learning_empty">No learning content yet</string>
+
+    <!-- Library -->
+    <string name="library_title">Personal Library</string>
+    <string name="library_search_placeholder">Search old questions...</string>
+    <string name="library_filter_all">All</string>
+    <string name="library_tab_questions">Questions</string>
+    <string name="library_tab_quizzes">Quiz history</string>
+    <string name="library_empty_questions">No question history yet.</string>
+    <string name="library_empty_quizzes">No quiz history yet.</string>
+    <string name="library_offline_banner">No network — showing saved data. New questions will sync when internet is available.</string>
+    <string name="library_suggest_topic">You ask a lot about \"%s\", consider reviewing this topic!</string>
+    <string name="library_btn_create_quiz">Create practice quiz</string>
+    <string name="library_quiz_default_topic">Practice quiz</string>
+    <string name="library_quiz_no_detail">No question details for this quiz session.</string>
+    <string name="quiz_user_answer_label">Your answer: </string>
+    <string name="quiz_correct_answer_label">Correct answer: </string>
+    <string name="quiz_no_answer">(no answer)</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Account</string>
+    <string name="profile_sign_out_confirm">Are you sure you want to sign out?</string>
+    <string name="profile_btn_security">Security &amp; Safety</string>
+    <string name="profile_gamification_error">Failed to load gamification data: %s</string>
+    <string name="profile_level">Level %d</string>
+    <string name="profile_xp_progress">%1$d/%2$d XP to level %3$d</string>
+    <string name="profile_stat_questions">Questions asked</string>
+    <string name="profile_stat_quizzes">Quizzes done</string>
+    <string name="profile_stat_perfect">Perfect scores</string>
+    <string name="profile_badges_title">Achievement badges</string>
+    <string name="profile_leaderboard_title">Leaderboard</string>
+    <string name="profile_leaderboard_empty">No ranking data yet.</string>
+    <string name="profile_leaderboard_your_rank">Your rank</string>
+    <string name="profile_language_label">Language</string>
+    <string name="profile_language_vi">Vietnamese</string>
+    <string name="profile_language_en">English</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty">No notifications yet.</string>
+    <string name="notifications_section_mistakes">Repeated mistake warnings</string>
+    <string name="notifications_section_bookmarks">Bookmark review reminders</string>
+    <string name="notifications_section_motivation">Learning motivation</string>
+
+    <!-- Security -->
+    <string name="security_title">Security &amp; Safety</string>
+    <string name="security_2fa_title">Two-factor authentication (2FA)</string>
+    <string name="security_2fa_none_desc">Not enabled. Enable 2FA to protect your account with an authenticator app (Google Authenticator, Authy...).</string>
+    <string name="security_2fa_btn_enable">Enable two-factor authentication</string>
+    <string name="security_2fa_step1">1. Scan the QR code with your authenticator app:</string>
+    <string name="security_2fa_manual_secret">Or enter the secret manually:</string>
+    <string name="security_2fa_step2">2. Enter the 6-digit code from the app to confirm:</string>
+    <string name="security_2fa_active_status">Active</string>
+    <string name="security_2fa_active_desc">Your account is protected with an authenticator app. Each sign-in will require a 6-digit code.</string>
+    <string name="security_2fa_btn_disable">Disable 2FA</string>
+    <string name="security_2fa_disable_title">Disable two-factor authentication</string>
+    <string name="security_2fa_disable_body">Are you sure you want to disable 2FA protection? Your account will be less secure.</string>
+    <string name="security_encryption_title">Data encryption</string>
+    <string name="security_encryption_desc">Questions, answers and attached images are encrypted with AES-256 before being stored on the server. The encryption key is derived from your password and never leaves your device.</string>
+    <string name="security_encryption_active">Active</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome">Welcome to JAZ! 👋</string>
+    <string name="onboarding_subtitle">Smart Math learning assistant</string>
+    <string name="onboarding_pick_level">What level are you studying at?</string>
+    <string name="btn_continue">Continue</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title_default">Practice quiz</string>
+    <string name="quiz_no_quiz">No quiz available. Create one from your Personal Library.</string>
+    <string name="quiz_progress">Question %1$d/%2$d</string>
+    <string name="quiz_fill_placeholder">Fill in the blank...</string>
+    <string name="quiz_answer_placeholder">Enter your answer...</string>
+    <string name="quiz_correct">Correct!</string>
+    <string name="quiz_wrong_prefix">Wrong. Answer:</string>
+    <string name="quiz_btn_check">Check</string>
+    <string name="quiz_btn_next">Next question</string>
+    <string name="quiz_btn_result">See results</string>
+    <string name="quiz_btn_done">Done</string>
+    <string name="quiz_correct_answers">Correct answers</string>
+    <string name="quiz_answer_correct_label">Correct answer: </string>
+    <string name="quiz_setup_title">Create practice quiz</string>
+    <string name="quiz_setup_select_types">Select the question types you want to practice:</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_create_quiz">Create quiz</string>
+
+    <!-- Image Picker -->
+    <string name="image_picker_title">Upload image</string>
+    <string name="image_picker_gallery_title">Upload from gallery</string>
+    <string name="image_picker_gallery_subtitle">Choose an existing photo on your device</string>
+    <string name="image_picker_camera_title">Take a new photo</string>
+    <string name="image_picker_camera_subtitle">Open camera to take a photo</string>
+
+    <!-- Errors -->
+    <string name="error_title">An error occurred</string>
+    <string name="error_dismiss">Dismiss</string>
+    <string name="error_network">No network connection. Please try again.</string>
+
+    <!-- Navigation back -->
+    <string name="nav_back">Back</string>
+
+    <!-- Enum: QuizQuestionType -->
+    <string name="quiz_type_multiple_choice">Multiple choice</string>
+    <string name="quiz_type_short_answer">Short answer</string>
+    <string name="quiz_type_fill_in_blank">Fill in the blank</string>
+
+    <!-- Enum: Subject -->
+    <string name="subject_mathematics">Math</string>
+    <string name="subject_english">English</string>
+    <string name="subject_history">History</string>
+
+    <!-- Enum: ExplanationStyle -->
+    <string name="style_short">Short</string>
+    <string name="style_detailed">Detailed</string>
+    <string name="style_step_by_step">Step-by-step</string>
+
+    <!-- Enum: EducationLevel (chat) -->
+    <string name="edu_level_elementary">Elementary</string>
+    <string name="edu_level_middle_school">Middle School</string>
+    <string name="edu_level_high_school">High School</string>
+    <string name="edu_level_university">University</string>
+
+    <!-- Enum: EducationLevel (onboarding) -->
+    <string name="edu_level_middle_school_desc">Grades 6–9</string>
+    <string name="edu_level_high_school_desc">Grades 10–12</string>
+    <string name="edu_level_university_desc">University student</string>
+
+    <!-- Badge titles -->
+    <string name="badge_first_question_title">First question</string>
+    <string name="badge_first_question_desc">Ask your first question to AI</string>
+    <string name="badge_curious_learner_title">Curious learner</string>
+    <string name="badge_curious_learner_desc">Ask 50 questions to AI</string>
+    <string name="badge_first_quiz_title">First quiz</string>
+    <string name="badge_first_quiz_desc">Complete 1 practice quiz</string>
+    <string name="badge_quiz_expert_title">Quiz expert</string>
+    <string name="badge_quiz_expert_desc">Complete 20 practice quizzes</string>
+    <string name="badge_perfect_score_title">Perfect score</string>
+    <string name="badge_perfect_score_desc">Get 100% in a quiz</string>
+    <string name="badge_level5_title">Level 5</string>
+    <string name="badge_level5_desc">Reach level 5</string>
+
+    <!-- Aliases / missing keys referenced by screen files -->
+    <string name="ai_answer_bookmark">Bookmark</string>
+    <string name="ai_answer_unbookmark">Remove bookmark</string>
+    <string name="ai_answer_follow_up_loading">Answering…</string>
+    <string name="ai_answer_follow_up_placeholder">Ask a follow-up…</string>
+    <string name="ai_answer_follow_up_section">Follow-up questions</string>
+    <string name="ai_answer_loading">AI is answering…</string>
+    <string name="ai_answer_quiz_ready_title">Practice quiz ready!</string>
+    <string name="ai_answer_quiz_ready_body">Test your understanding with a quick practice quiz based on this question.</string>
+    <string name="ai_answer_start_quiz">Start Quiz</string>
+    <string name="ask_ai_edu_level_label">Education level</string>
+    <string name="ask_ai_processing">Processing…</string>
+    <string name="ask_ai_remove_image">Remove image</string>
+    <string name="ask_ai_submit">Ask AI</string>
+    <string name="badge_level_5_title">Level 5</string>
+    <string name="badge_level_5_desc">Reach level 5</string>
+    <string name="cancel">Cancel</string>
+    <string name="chat_empty_greeting">Hello! I\'m JAZ AI 👋</string>
+    <string name="chat_empty_hint">Ask me anything about your lessons or topics you want to explore.</string>
+    <string name="chat_input_placeholder">Message JAZ AI…</string>
+    <string name="chat_send">Send</string>
+    <string name="dialog_close">Close</string>
+    <string name="learning_ask_ai_btn">Ask AI about this</string>
+    <string name="library_create_quiz_btn">Create practice quiz</string>
+    <string name="library_no_answer">(no answer)</string>
+    <string name="library_suggest_prefix">You ask a lot about &quot;%s&quot;, consider reviewing this topic!</string>
+    <string name="library_your_answer_label">Your answer: </string>
+    <string name="profile_level_detail">Level %d</string>
+    <string name="profile_security_btn">Security &amp; Safety</string>
+    <string name="profile_sign_out_btn">Sign out</string>
+    <string name="profile_sign_out_dialog_title">Sign out</string>
+    <string name="profile_sign_out_dialog_body">Are you sure you want to sign out?</string>
+    <string name="profile_xp">%d XP</string>
+    <string name="quiz_check">Check</string>
+    <string name="quiz_correct_label">Correct answer: </string>
+    <string name="quiz_done">Done</string>
+    <string name="quiz_incorrect">Wrong. Answer:</string>
+    <string name="quiz_next_question">Next question</string>
+    <string name="quiz_question_counter">Question %1$d/%2$d</string>
+    <string name="quiz_score_format">%1$d/%2$d correct</string>
+    <string name="quiz_screen_title">Quiz: %s</string>
+    <string name="quiz_screen_title_default">Practice quiz</string>
+    <string name="quiz_see_result">See results</string>
+    <string name="quiz_setup_confirm">Create quiz</string>
+    <string name="quiz_setup_subtitle">Select the question types you want to practice:</string>
+    <string name="quiz_short_answer_placeholder">Enter your answer…</string>
+    <string name="security_2fa_active">Active</string>
+    <string name="security_2fa_code_label">Authentication code</string>
+    <string name="security_2fa_confirm_btn">Confirm</string>
+    <string name="security_2fa_disable_btn">Disable 2FA</string>
+    <string name="security_2fa_enable_btn">Enable two-factor authentication</string>
+    <string name="security_2fa_enroll_manual">Or enter the secret manually:</string>
+    <string name="security_2fa_enroll_step1">1. Scan the QR code with your authenticator app:</string>
+    <string name="security_2fa_enroll_step2">2. Enter the 6-digit code from the app to confirm:</string>
+    <string name="security_disable_2fa_title">Disable two-factor authentication</string>
+    <string name="security_disable_2fa_body">Are you sure you want to disable 2FA protection? Your account will be less secure.</string>
+    <string name="security_disable_2fa_confirm">Confirm</string>
+</resources>
